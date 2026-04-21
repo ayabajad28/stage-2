@@ -1,0 +1,83 @@
+[
+  {
+    "id": "cat-ordinateurs",
+    "nom": "Ordinateurs",
+    "description": "Ordinateurs portables, de bureau, serveurs",
+    "icone": "💻",
+    "couleur": "#3B82F6",
+    "ordre": 1,
+    "actif": true
+  },
+  {
+    "id": "cat-reseau-telecom",
+    "nom": "Réseau & Télécom",
+    "description": "Switches, routeurs, Wi-Fi, téléphonie IP",
+    "icone": "🌐",
+    "couleur": "#10B981",
+    "ordre": 2,
+    "actif": true
+  },
+  {
+    "id": "cat-accessoires",
+    "nom": "Accessoires",
+    "description": "Claviers, souris, casques, câbles",
+    "icone": "🧩",
+    "couleur": "#F59E0B",
+    "ordre": 3,
+    "actif": true
+  },
+  {
+    "id": "cat-stockage",
+    "nom": "Stockage",
+    "description": "SSD, HDD, NAS, cartes mémoire",
+    "icone": "💾",
+    "couleur": "#6366F1",
+    "ordre": 4,
+    "actif": true
+  },
+  {
+    "id": "cat-serveurs",
+    "nom": "Serveurs",
+    "description": "Serveurs rack, tour et blades",
+    "icone": "🖥️",
+    "couleur": "#0EA5E9",
+    "ordre": 5,
+    "actif": true
+  },
+  {
+    "id": "cat-securite",
+    "nom": "Sécurité",
+    "description": "Caméras, alarmes, contrôle d'accès",
+    "icone": "🔒",
+    "couleur": "#6B7280",
+    "ordre": 6,
+    "actif": true
+  },
+  {
+    "id": "cat-audio-video",
+    "nom": "Audio/Vidéo",
+    "description": "Projecteurs, écrans, sonorisation",
+    "icone": "🎧",
+    "couleur": "#A855F7",
+    "ordre": 7,
+    "actif": true
+  },
+  {
+    "id": "cat_1756568352431",
+    "nom": "Accessoires & fournitures",
+    "description": "",
+    "icone": "📦",
+    "couleur": "#3B82F6",
+    "ordre": 8,
+    "actif": true
+  },
+  {
+    "id": "cat_1756720472352",
+    "nom": "Ordinateurs Portables",
+    "description": "",
+    "icone": "📦",
+    "couleur": "#3B82F6",
+    "ordre": 9,
+    "actif": true
+  }
+]

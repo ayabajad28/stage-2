@@ -1,0 +1,54 @@
+
+[
+  {
+    "id": "user_1751879982970",
+    "email": "ahmed.benali@gmail.com",
+    "nom": "Ahmed Benali",
+    "prenom": "Ahmed",
+    "nomFamille": "Benali",
+    "telephone": "+212667040228",
+    "entreprise": "RAMSYS MAROC",
+    "secteurActivite": "informatique",
+    "motDePasse": "$2b$10$tmu5giRmGheQUDY3sc0coegoV/p4LsAvjTJvJKv2swH.LCuFGwHEi",
+    "role": "ADMIN",
+    "permissions": ["dashboard", "produits", "commandes", "clients", "utilisateurs", "rapports", "configuration"],
+    "dateCreation": "2025-07-07T09:19:42.970Z",
+    "dateModification": "2025-07-07T09:19:42.970Z",
+    "actif": true,
+    "emailVerifie": false
+  },
+  {
+    "id": "user_1751880767265",
+    "email": "test@ramsysmaroc.com",
+    "nom": "Test User",
+    "prenom": "Test",
+    "nomFamille": "User",
+    "telephone": "+212612345678",
+    "entreprise": "Test Corp",
+    "secteurActivite": "informatique",
+    "motDePasse": "$2b$12$rkN1FzEN.Wv74p7CAr29y.DS/0Ll3N654/3Bafksg/6mXyXM6BvRS",
+    "role": "CLIENT",
+    "permissions": [],
+    "dateCreation": "2025-07-07T09:32:47.266Z",
+    "dateModification": "2025-07-07T09:32:47.266Z",
+    "actif": true,
+    "emailVerifie": false
+  },
+  {
+    "id": "user_1751880951090",
+    "email": "demo@ramsysmaroc.ma",
+    "nom": "Youssef Benali",
+    "prenom": "Youssef",
+    "nomFamille": "Benali",
+    "telephone": "+212524123456",
+    "entreprise": "RAMSYS MAROC SARL",
+    "secteurActivite": "informatique",
+    "motDePasse": "$2b$12$WFJ5ds/DEUBkHEE4MHJmWeGBzeh.gf9Yz8ma1LPtc5gzEhtGOD4Fe",
+    "role": "MANAGER",
+    "permissions": ["dashboard", "produits", "commandes", "clients", "rapports"],
+    "dateCreation": "2025-07-07T09:35:51.090Z",
+    "dateModification": "2025-07-07T09:35:51.090Z",
+    "actif": true,
+    "emailVerifie": false
+  }
+]

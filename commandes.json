@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cmd_001",
+    "numero": "CMD-2025-001",
+    "userId": "user_1751879982970",
+    "statut": "LIVREE",
+    "dateCommande": "2025-07-01T10:30:00Z",
+    "dateLivraison": "2025-07-03T14:15:00Z",
+    "adresseLivraison": {
+      "nom": "Ahmed Benali",
+      "adresse": "12 Avenue Mohammed V",
+      "ville": "Marrakech",
+      "codePostal": "40000",
+      "pays": "Maroc"
+    },
+    "items": [
+      {
+        "produitId": "prod_001",
+        "quantite": 1,
+        "prixUnitaire": 12500,
+        "total": 12500
+      },
+      {
+        "produitId": "prod_003",
+        "quantite": 1,
+        "prixUnitaire": 2800,
+        "total": 2800
+      }
+    ],
+    "sousTotal": 15300,
+    "tva": 2295,
+    "fraisLivraison": 0,
+    "total": 17595,
+    "methodePaiement": "CMI",
+    "statutPaiement": "PAYE"
+  },
+  {
+    "id": "cmd_002",
+    "numero": "CMD-2025-002",
+    "userId": "user_1751880767265",
+    "statut": "EXPEDIEE",
+    "dateCommande": "2025-07-05T09:15:00Z",
+    "dateExpedition": "2025-07-06T16:45:00Z",
+    "adresseLivraison": {
+      "nom": "Test User",
+      "adresse": "25 Rue de la Liberté",
+      "ville": "Casablanca",
+      "codePostal": "20000",
+      "pays": "Maroc"
+    },
+    "items": [
+      {
+        "produitId": "prod_002",
+        "quantite": 2,
+        "prixUnitaire": 3200,
+        "total": 6400
+      }
+    ],
+    "sousTotal": 6400,
+    "tva": 960,
+    "fraisLivraison": 50,
+    "total": 7410,
+    "methodePaiement": "PayPal",
+    "statutPaiement": "PAYE"
+  },
+  {
+    "id": "cmd_003",
+    "numero": "CMD-2025-003",
+    "userId": "user_1751880951090",
+    "statut": "CONFIRMEE",
+    "dateCommande": "2025-07-06T14:20:00Z",
+    "adresseLivraison": {
+      "nom": "Youssef Benali",
+      "adresse": "78 Boulevard Zerktouni",
+      "ville": "Marrakech",
+      "codePostal": "40000",
+      "pays": "Maroc"
+    },
+    "items": [
+      {
+        "produitId": "prod_005",
+        "quantite": 1,
+        "prixUnitaire": 8500,
+        "total": 8500
+      },
+      {
+        "produitId": "prod_006",
+        "quantite": 3,
+        "prixUnitaire": 1200,
+        "total": 3600
+      }
+    ],
+    "sousTotal": 12100,
+    "tva": 1815,
+    "fraisLivraison": 0,
+    "total": 13915,
+    "methodePaiement": "Virement bancaire",
+    "statutPaiement": "EN_ATTENTE"
+  },
+  {
+    "id": "cmd_004",
+    "numero": "CMD-2025-004",
+    "userId": "user_1751879982970",
+    "statut": "EN_ATTENTE",
+    "dateCommande": "2025-07-07T08:45:00Z",
+    "adresseLivraison": {
+      "nom": "Ahmed Benali",
+      "adresse": "12 Avenue Mohammed V",
+      "ville": "Marrakech",
+      "codePostal": "40000",
+      "pays": "Maroc"
+    },
+    "items": [
+      {
+        "produitId": "prod_004",
+        "quantite": 10,
+        "prixUnitaire": 45,
+        "total": 450
+      }
+    ],
+    "sousTotal": 450,
+    "tva": 67.5,
+    "fraisLivraison": 30,
+    "total": 547.5,
+    "methodePaiement": "À la livraison",
+    "statutPaiement": "EN_ATTENTE"
+  },
+  {
+    "id": "cmd_005",
+    "numero": "CMD-2025-005",
+    "userId": "user_1751880767265",
+    "statut": "ANNULEE",
+    "dateCommande": "2025-07-04T11:30:00Z",
+    "dateAnnulation": "2025-07-04T15:00:00Z",
+    "raisonAnnulation": "Produit non disponible",
+    "adresseLivraison": {
+      "nom": "Test User",
+      "adresse": "25 Rue de la Liberté",
+      "ville": "Casablanca",
+      "codePostal": "20000",
+      "pays": "Maroc"
+    },
+    "items": [
+      {
+        "produitId": "prod_004",
+        "quantite": 5,
+        "prixUnitaire": 45,
+        "total": 225
+      }
+    ],
+    "sousTotal": 225,
+    "tva": 33.75,
+    "fraisLivraison": 30,
+    "total": 288.75,
+    "methodePaiement": "CMI",
+    "statutPaiement": "REMBOURSE"
+  }
+]
